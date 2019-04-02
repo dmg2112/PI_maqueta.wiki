@@ -1,1 +1,2 @@
-EmpaWake is an app oriented for people of all kinds. The original aim was to provide a tool for autoevaluation of the empathy expressing points of view 
+
+EmpaWake es una aplicacion orientada al entendimiento y la autoevaluacion de la empatia por parte de neurotipicos y neurodivergentes y asi acercar ambos mundos. 
